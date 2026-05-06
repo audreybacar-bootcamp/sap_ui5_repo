@@ -1,6 +1,72 @@
-<mvc:View controllerName="sapui5github.controller.MainView"
-    xmlns:mvc="sap.ui.core.mvc"
-    xmlns="sap.m">
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:sap.ui.layout.form="sap.ui.layout.form" controllerName="sapui5github.controller.MainView">
+
     <Page id="page" title="{i18n>title}">
+        <content>
+            <sap.ui.layout.form:Form editable="true" id="form0">
+
+                <sap.ui.layout.form:formContainers>
+                    <sap.ui.layout.form:FormContainer title="Form" id="container1">
+
+                        <sap.ui.layout.form:formElements>
+
+                            <!-- Name -->
+                            <sap.ui.layout.form:FormElement label="Name" id="element1">
+                                <sap.ui.layout.form:fields>                                    
+                                <HBox id="hbox1" fitContainer="true" renderType="Bare" width="50%">
+                                    <Input width="100%" id="name"/>
+                                    </HBox>
+
+                                </sap.ui.layout.form:fields>
+                            </sap.ui.layout.form:FormElement>
+                            <sap.ui.layout.form:FormElement label="Street/No." id="element5">
+                                <sap.ui.layout.form:fields>
+                                    <HBox id="hbox2" fitContainer="true" renderType="Bare" width="50%">
+                                        <Input width="70%" id="Street"/>
+                                        <Input width="30%" id="No"/>
+                                    </HBox>
+                                </sap.ui.layout.form:fields>
+                            </sap.ui.layout.form:FormElement>
+
+                            <sap.ui.layout.form:FormElement label="Zip Code/City:" id="element6">
+                                <sap.ui.layout.form:fields>
+                                    <HBox id="hbox3" fitContainer="true" renderType="Bare" width="50%">
+                                        <Input width="30%" id="inputzipcode"/>
+                                        <Input width="70%" id="city"/>
+                                    </HBox>
+                                </sap.ui.layout.form:fields>
+                            </sap.ui.layout.form:FormElement>
+                                <sap.ui.layout.form:FormElement label="Country" id="element7">
+                                    <sap.ui.layout.form:fields>
+
+                                        <HBox id="hbox4" fitContainer="true" renderType="Bare" width="50%">
+
+                                            <Select id="mySelect" change="onSelectChange">
+                                                <items>
+                                                    <core:Item key="1" text="Germany"/>
+                                                    <core:Item key="2" text="England"/>
+                                                    <core:Item key="3" text="Philippines"/>
+                                                    <core:Item key="4" text="USA"/>
+                                                </items>
+                                            </Select>
+
+                                        </HBox>
+
+                                    </sap.ui.layout.form:fields>
+                                </sap.ui.layout.form:FormElement>
+                                <sap.ui.layout.form:FormElement label="Country" id="element8">
+                                <Button xmlns="sap.m" text="Save" id="Save" width="100px" type="Accept"/>
+                              <sap.ui.layout.form:fields>
+                                  <Button xmlns="sap.m" text="Clear" press = "onClear" id="clear" width="100px" type="Ghost"/>
+                              </sap.ui.layout.form:fields>
+                              </sap.ui.layout.form:FormElement>
+                        </sap.ui.layout.form:formElements>
+                    </sap.ui.layout.form:FormContainer>
+                </sap.ui.layout.form:formContainers>
+
+                <sap.ui.layout.form:layout>
+                    <sap.ui.layout.form:ResponsiveGridLayout id="layout0"/>
+                </sap.ui.layout.form:layout>
+            </sap.ui.layout.form:Form>
+        </content>
     </Page>
 </mvc:View>
